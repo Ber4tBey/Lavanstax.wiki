@@ -13,7 +13,7 @@ Botu kurarken kullanıcı ve şifreniz istenicektir Lavander adminleri şifreniz
 
 3. Aşağıdaki gibi **Reveal** butonuna basıp api keyimizi kopyalıyoruz.
 
-![reveal](../assets/images/reveal.jpg)
+![reveal](https://imgyukle.com/f/2022/06/29/Vh8azx.jpg)
 
 
 ##
@@ -33,12 +33,12 @@ Yakında
 Eğer size Y/N gibi sorular sorursa hepsine Y yazın. Tüm işlemler sorunsuz olursa karşınıza bir seçim ekranı gelecektir.
 
 
-![lang](../assets/images/lang.jpg)
+![lang](https://imgyukle.com/f/2022/06/29/Vh8H96.jpg)
 
 Yukarıdaki gibi numaralara göre dilinizi seçiniz.
 
 
-![apı](../assets/images/apı.jpg)
+![apı](https://imgyukle.com/f/2022/06/29/Vh8NSp.jpg)
 Heroku dan aldığımız api keyimizi buraya giriyoruz.
 
 ##
