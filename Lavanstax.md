@@ -22,7 +22,7 @@ Güvenlik konusunda endişeleriniz varsa, kendi bilgisayarınıza yükleyebilirs
 
 ## ⚠️ Uyarı!
 ```
-Userbot nedeniyle; Instagram hesabınız yasaklanmış olabilir.
+Userbot nedeniyle; Instagram hesabınız yasaklanabilir.
 Bu açık kaynaklı bir projedir, yaptığınız her şeyden siz sorumlusunuz.
 Lavander yöneticileri kesinlikle sorumluluk kabul etmezler.
 Lavanstax'ı kurarak bu sorumlulukları kabul etmiş sayılırsınız.
